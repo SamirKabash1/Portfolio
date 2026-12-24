@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+      } catch (e) {}
+      document.documentElement.dataset.theme =
+        t ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Samir Kabashi – IT Systems &amp; Network Administrator</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#top">SK<span>.</span></a>
+      <nav>
+        <a href="#experience">Experience</a><a href="#skills">Skills</a
+        ><a href="#projects">Projects</a><a href="#contact">Contact</a
+        ><button
+          id="theme"
+          type="button"
+          aria-label="Switch light or dark mode"
+        >
+          <svg
+            class="sun"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"
+            /></svg
+          ><svg
+            class="moon"
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main id="top">
+      <div class="band">
+        <canvas id="net" aria-hidden="true"></canvas>
+        <div class="hero">
+          <div>
+            <p class="status">Currently at AZTECH, Prishtina</p>
+            <h1>Samir Kabashi</h1>
+            <p class="role">IT Systems &amp; Network Administrator</p>
+            <p class="muted">
+              I keep the systems and networks behind 16 retail locations, online
+              shops and headquarters running. I also have a software development
+              background in .NET, React and PHP.
+            </p>
+            <p>
+              <a
+                class="btn"
+                href="assets/Samir_Kabashi_CV.pdf"
+                target="_blank"
+                rel="noopener"
+                >Download CV</a
+              ><a class="btn ghost" href="#contact">Contact me</a>
+            </p>
+          </div>
+          <img src="assets/profile-pic.jpeg" alt="Samir Kabashi" />
+        </div>
+      </div>
+      <div class="stats">
+        <div><b data-n="16">16</b><span>retail locations supported</span></div>
+        <div><b data-n="3">3</b><span>online shops</span></div>
+        <div><b data-n="2">2</b><span>featured projects</span></div>
+        <div><b data-n="2026">2026</b><span>BSc graduate</span></div>
+      </div>
+      <section id="about">
+        <h2>What I do</h2>
+        <div class="grid three">
+          <article class="card">
+            <i>01</i>
+            <h3>Infrastructure &amp; Networks</h3>
+            <p class="muted">
+              Networks, servers and devices kept available across stores and
+              headquarters.
+            </p>
+          </article>
+          <article class="card">
+            <i>02</i>
+            <h3>Users &amp; Microsoft 365</h3>
+            <p class="muted">
+              Active Directory, accounts, access permissions and day-to-day
+              support.
+            </p>
+          </article>
+          <article class="card">
+            <i>03</i>
+            <h3>Web &amp; Development</h3>
+            <p class="muted">
+              Website updates, plus full-stack work with .NET, React and PHP.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="companies">
+        <h2>IT infrastructure I help maintain</h2>
+        <div class="grid companies">
+          <article class="card">
+            <h3>AZTECH</h3>
+            <p class="muted">
+              Head office, 11 retail locations and online shop
+            </p>
+          </article>
+          <article class="card">
+            <h3>DECATHLON</h3>
+            <p class="muted">2 retail and online shop</p>
+          </article>
+          <article class="card">
+            <h3>GIFI</h3>
+            <p class="muted">3 retail and online shop</p>
+          </article>
+          <article class="card">
+            <h3>GALERIA SHOPPING MALL</h3>
+            <p class="muted">Shopping mall IT infrastructure</p>
+          </article>
+        </div>
+      </section>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="job card">
+            <p class="date">Nov 2026 – Present</p>
+            <h3>IT Systems &amp; Network Administrator</h3>
+            <p class="muted">AZTECH, Head Office · Prishtina</p>
+            <details open>
+              <summary>Responsibilities</summary>
+              <ul>
+                <li>
+                  Maintain IT infrastructure across 16 retail locations (AZTECH,
+                  DECATHLON, GIFI), Galeria Shopping Mall, e-commerce platforms
+                  and headquarters.
+                </li>
+                <li>
+                  Administer the network, servers, user accounts and access
+                  permissions.
+                </li>
+                <li>
+                  Manage Active Directory and Microsoft 365, including user
+                  support.
+                </li>
+                <li>
+                  Administer Pro-Data: create and license new agents and set
+                  their access permissions.
+                </li>
+                <li>
+                  Install and troubleshoot computers, printers and network
+                  devices.
+                </li>
+                <li>
+                  Resolve hardware, software and connectivity issues for
+                  employees.
+                </li>
+                <li>Support CCTV and security systems.</li>
+                <li>
+                  Help maintain the company websites: content, images and
+                  layout.
+                </li>
+              </ul>
+            </details>
+          </article>
+          <p class="promo">↑ Promoted within AZTECH</p>
+          <article class="job card">
+            <p class="date">Jan 2026 – Nov 2026</p>
+            <h3>Sales Representative</h3>
+            <p class="muted">AZTECH, Prishtina Mall · Prishtina</p>
+            <details>
+              <summary>Responsibilities</summary>
+              <ul>
+                <li>
+                  Advised customers, including English-speaking and
+                  international clients.
+                </li>
+                <li>Kept product displays stocked and organized.</li>
+                <li>
+                  Shared customer feedback with management to refine promotions.
+                </li>
+              </ul>
+            </details>
+          </article>
+          <p class="muted also">
+            Also: Online Sales Specialist on social media platforms (customer
+            support, stock and listings).
+          </p>
+        </div>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid three">
+          <div class="card">
+            <h3>Systems &amp; Networks</h3>
+            <ul class="tags">
+              <li>Network infrastructure</li>
+              <li>Servers</li>
+              <li>Active Directory</li>
+              <li>Microsoft 365</li>
+              <li>Windows Server</li>
+              <li>VLAN</li>
+              <li>VPN</li>
+              <li>Firewall</li>
+              <li>Pro-Data</li>
+              <li>Hardware support</li>
+              <li>CCTV</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Development</h3>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Vue</li>
+              <li>Node.js</li>
+              <li>C# .NET</li>
+              <li>Java</li>
+              <li>PHP</li>
+              <li>HTML &amp; CSS</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Data &amp; Workflow</h3>
+            <ul class="tags">
+              <li>MSSQL</li>
+              <li>phpMyAdmin</li>
+              <li>H2</li>
+              <li>Git &amp; GitHub</li>
+              <li>Agile Scrum</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card project">
+            <a class="preview" href="https://unionapplication.netlify.app" target="_blank" rel="noopener" aria-label="Open the Union App live demo">
+              <iframe src="https://unionapplication.netlify.app" title="Union App demo preview" loading="lazy" tabindex="-1" scrolling="no"></iframe>
+            </a>
+            <h3>Union App</h3>
+            <p class="muted">
+              A social network with profiles, photo uploads and sign-in. ASP.NET
+              Core with Clean Architecture, React, TypeScript and SQL Server.
+            </p>
+            <p>
+              <a class="link" href="https://unionapplication.netlify.app" target="_blank" rel="noopener">Live demo ↗</a
+              ><a
+                class="link"
+                href="https://github.com/SamirKabashi/Lab2"
+                target="_blank"
+                rel="noopener"
+                >GitHub ↗</a
+              ><a
+                class="link"
+                href="assets/Dokumentimi.pdf"
+                target="_blank"
+                rel="noopener"
+                >Documentation ↗</a
+              >
+            </p>
+          </article>
+          <article class="card project">
+            <a class="preview" href="https://teslademophone.netlify.app" target="_blank" rel="noopener" aria-label="Open the Tesla Phone live demo">
+              <iframe src="https://teslademophone.netlify.app" title="Tesla Phone demo preview" loading="lazy" tabindex="-1" scrolling="no"></iframe>
+            </a>
+            <h3>Tesla Phone</h3>
+            <p class="muted">
+              A web application built with HTML, CSS, JavaScript, PHP and
+              phpMyAdmin.
+            </p>
+            <p>
+              <a class="link" href="https://teslademophone.netlify.app" target="_blank" rel="noopener">Live demo ↗</a
+              ><a
+                class="link"
+                href="https://github.com/SamirKabashi/InxhWebit"
+                target="_blank"
+                rel="noopener"
+                >GitHub ↗</a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="grid">
+          <div class="card">
+            <p class="date">Graduated June 2026</p>
+            <h3>BSc in Computer Science and Engineering</h3>
+            <p class="muted">University for Business and Technology (UBT)</p>
+          </div>
+          <div class="card">
+            <p class="date">July 2025</p>
+            <h3>English Certificate, B2</h3>
+            <p class="muted">Creative School, Prishtina</p>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Get in touch</h2>
+        <p>
+          <a class="btn" href="mailto:samirik122@gmail.com"
+            >samirik122@gmail.com</a
+          ><a
+            class="btn ghost"
+            href="https://www.linkedin.com/in/samir-kabashi/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          ><a
+            class="btn ghost"
+            href="https://github.com/SamirKabashi"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer>© 2026 Samir Kabashi</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
